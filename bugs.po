@@ -1,7 +1,8 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) 2001 Python Software Foundation
 # This file is distributed under the same license as the Python package.
-# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# Rezha Julio <contact@rezhajulio.id>, 2026.
+# Herpiko Dwi Aguno <herpiko@gmail.com>, 2026.
 #
 # Translators:
 # python-doc bot, 2025
@@ -13,7 +14,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-13 20:42+0000\n"
 "PO-Revision-Date: 2025-09-16 00:00+0000\n"
-"Last-Translator: python-doc bot, 2025\n"
+"Last-Translator: Rezha Julio <contact@rezhajulio.id>\n"
 "Language-Team: Indonesian (https://app.transifex.com/python-doc/teams/5390/"
 "id/)\n"
 "MIME-Version: 1.0\n"
@@ -39,6 +40,10 @@ msgid ""
 "Python as it streamlines the process and involves fewer people. Learn how "
 "to :ref:`contribute <contributing-to-python>`."
 msgstr ""
+"Terkadang, memperbaiki kekutu sendiri dan menyumbangkan tambalan perbaikan "
+"ke Python bisa lebih cepat karena prosesnya lebih ringkas dan melibatkan "
+"lebih sedikit orang. Pelajari cara :ref:`berkontribusi <contributing-to-"
+"python>`."
 
 msgid "Documentation bugs"
 msgstr "Dokumentasi *bugs*"
@@ -59,6 +64,8 @@ msgid ""
 "documentation, submit the report to the `translation’s repository "
 "<TRANSLATION_REPO_>`_ instead."
 msgstr ""
+"Jika ada kekutu atau usulan perbaikan menyangkut terjemahan dokumentasi ini, "
+"kirim laporannya ke `repositori terjemahan <TRANSLATION_REPO_>`_."
 
 msgid ""
 "You can also open a discussion item on our `Documentation Discourse forum "
@@ -112,11 +119,15 @@ msgid ""
 "`Documentation Translations <https://devguide.python.org/documentation/"
 "translations/translating/#translation-coordinators>`_"
 msgstr ""
+"`Terjemahan Dokumentasi <https://devguide.python.org/documentation/"
+"translations/translating/#translation-coordinators>`_"
 
 msgid ""
 "A list of GitHub pages for documentation translation and their coordination "
 "teams."
 msgstr ""
+"Daftar halaman GitHub untuk terjemahan dokumentasi beserta tim "
+"koordinatornya."
 
 msgid "Using the Python issue tracker"
 msgstr "Menggunakan pelacak issue Python."
