@@ -1,7 +1,8 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) 2001 Python Software Foundation
 # This file is distributed under the same license as the Python package.
-# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# Rezha Julio <contact@rezhajulio.id>, 2026.
+# Herpiko Dwi Aguno <herpiko@gmail.com>, 2026.
 #
 #, fuzzy
 msgid ""
@@ -20,9 +21,10 @@ msgstr ""
 
 msgid ":mod:`!quopri` --- Encode and decode MIME quoted-printable data"
 msgstr ""
+":mod:`!quopri` --- Mengodekan dan mendekodekan data MIME quoted-printable"
 
 msgid "**Source code:** :source:`Lib/quopri.py`"
-msgstr ""
+msgstr "**Kode sumber:** :source:`Lib/quopri.py`"
 
 msgid ""
 "This module performs quoted-printable transport encoding and decoding, as "
@@ -33,6 +35,13 @@ msgid ""
 "via the :mod:`base64` module is more compact if there are many such "
 "characters, as when sending a graphics file."
 msgstr ""
+"Modul ini melakukan pengodean dan pendekodean transport quoted-printable, "
+"sebagaimana didefinisikan dalam :rfc:`1521`: \"MIME (Multipurpose Internet "
+"Mail Extensions) Part One: Mechanisms for Specifying and Describing the "
+"Format of Internet Message Bodies\". Pengodean quoted-printable dirancang "
+"untuk data yang hanya memiliki sedikit karakter nonprintable; skema "
+"pengodean base64 yang tersedia melalui modul :mod:`base64` lebih ringkas "
+"jika ada banyak karakter seperti itu, misalnya saat mengirim berkas grafis."
 
 msgid ""
 "Decode the contents of the *input* file and write the resulting decoded "
@@ -42,6 +51,13 @@ msgid ""
 "encoded headers as described in :rfc:`1522`: \"MIME (Multipurpose Internet "
 "Mail Extensions) Part Two: Message Header Extensions for Non-ASCII Text\"."
 msgstr ""
+"Mendekodekan isi berkas *input* dan menulis data biner hasil dekode ke "
+"berkas *output*. *input* dan *output* harus berupa :term:`objek berkas biner "
+"<file object>`. Jika argumen opsional *header* ada dan bernilai true, "
+"underscore akan didekodekan sebagai spasi. Hal ini digunakan untuk "
+"mendekodekan header yang dikodekan \"Q\" sebagaimana dijelaskan "
+"dalam :rfc:`1522`: \"MIME (Multipurpose Internet Mail Extensions) Part Two: "
+"Message Header Extensions for Non-ASCII Text\"."
 
 msgid ""
 "Encode the contents of the *input* file and write the resulting quoted-"
@@ -53,32 +69,47 @@ msgid ""
 "as per :rfc:`1521`.  *header* is a flag which controls if spaces are encoded "
 "as underscores as per :rfc:`1522`."
 msgstr ""
+"Mengodekan isi berkas *input* dan menulis data quoted-printable yang "
+"dihasilkan ke berkas *output*. *input* dan *output* harus "
+"berupa :term:`objek berkas biner <file object>`. *quotetabs*, sebuah flag "
+"nonopsional yang mengontrol apakah spasi dan tab yang tersisip akan "
+"dikodekan; jika true, whitespace tersisip tersebut dikodekan, dan jika "
+"false, whitespace tersebut dibiarkan tidak dikodekan. Perhatikan bahwa spasi "
+"dan tab yang muncul di akhir baris selalu dikodekan, sesuai :rfc:`1521`. "
+"*header* adalah sebuah flag yang mengontrol apakah spasi dikodekan sebagai "
+"underscore sesuai :rfc:`1522`."
 
 msgid ""
 "Like :func:`decode`, except that it accepts a source :class:`bytes` and "
 "returns the corresponding decoded :class:`bytes`."
 msgstr ""
+"Seperti :func:`decode`, tetapi menerima sumber :class:`bytes` dan "
+"mengembalikan :class:`bytes` hasil dekode yang sesuai."
 
 msgid ""
 "Like :func:`encode`, except that it accepts a source :class:`bytes` and "
 "returns the corresponding encoded :class:`bytes`. By default, it sends a "
 "``False`` value to *quotetabs* parameter of the :func:`encode` function."
 msgstr ""
+"Seperti :func:`encode`, tetapi menerima sumber :class:`bytes` dan "
+"mengembalikan :class:`bytes` hasil kode yang sesuai. Secara bawaan, fungsi "
+"ini mengirim nilai ``False`` ke parameter *quotetabs* pada "
+"fungsi :func:`encode`."
 
 msgid "Module :mod:`base64`"
-msgstr ""
+msgstr "Modul :mod:`base64`"
 
 msgid "Encode and decode MIME base64 data"
-msgstr ""
+msgstr "Mengodekan dan mendekodekan data MIME base64"
 
 msgid "quoted-printable"
-msgstr ""
+msgstr "quoted-printable"
 
 msgid "encoding"
-msgstr ""
+msgstr "pengodean"
 
 msgid "MIME"
-msgstr ""
+msgstr "MIME"
 
 msgid "quoted-printable encoding"
-msgstr ""
+msgstr "pengodean quoted-printable"
