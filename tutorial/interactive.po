@@ -1,7 +1,8 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) 2001 Python Software Foundation
 # This file is distributed under the same license as the Python package.
-# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# Rezha Julio <contact@rezhajulio.id>, 2026.
+# Herpiko Dwi Aguno <herpiko@gmail.com>, 2026.
 #
 # Translators:
 # python-doc bot, 2025
@@ -13,7 +14,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-11 20:58+0000\n"
 "PO-Revision-Date: 2025-09-16 00:02+0000\n"
-"Last-Translator: python-doc bot, 2025\n"
+"Last-Translator: Rezha Julio <contact@rezhajulio.id>\n"
 "Language-Team: Indonesian (https://app.transifex.com/python-doc/teams/5390/"
 "id/)\n"
 "MIME-Version: 1.0\n"
@@ -54,6 +55,17 @@ msgid ""
 "named :file:`.python_history` in your user directory. The history will be "
 "available again during the next interactive interpreter session."
 msgstr ""
+"Pelengkapan nama variabel dan modul :ref:`diaktifkan secara otomatis "
+"<rlcompleter-config>` saat interpreter dimulai, sehingga tombol :kbd:`Tab` "
+"memanggil fungsi pelengkapan. Fungsi ini memeriksa nama pernyataan Python, "
+"variabel lokal saat ini, dan nama modul yang tersedia. Untuk ekspresi "
+"bertitik seperti ``string.a``, fungsi ini mengevaluasi ekspresi hingga "
+"``'.'`` terakhir, lalu menyarankan pelengkapan dari atribut objek hasilnya. "
+"Perlu diperhatikan, proses ini dapat menjalankan kode buatan aplikasi bila "
+"ekspresi melibatkan objek yang memiliki metode :meth:`~object.__getattr__`. "
+"Konfigurasi bawaan juga menyimpan riwayat ke berkas :file:`.python_history` "
+"di direktori pengguna. Riwayat tersebut akan tersedia lagi pada sesi "
+"interpreter interaktif berikutnya."
 
 msgid "Alternatives to the Interactive Interpreter"
 msgstr "Alternatif untuk Interpreter Interaktif"
@@ -66,6 +78,13 @@ msgid ""
 "might use the interpreter's symbol table.  A command to check (or even "
 "suggest) matching parentheses, quotes, etc., would also be useful."
 msgstr ""
+"Fasilitas ini adalah kemajuan besar dibandingkan interpreter versi "
+"sebelumnya, tetapi masih ada beberapa hal yang belum terpenuhi: akan lebih "
+"baik jika indentasi yang tepat disarankan pada baris lanjutan (parser tahu "
+"apakah token :data:`~token.INDENT` diperlukan selanjutnya). Mekanisme "
+"pelengkapan dapat memanfaatkan tabel simbol milik interpreter. Perintah "
+"untuk memeriksa (atau bahkan menyarankan) pasangan tanda kurung, tanda "
+"kutip, dan sejenisnya juga akan berguna."
 
 msgid ""
 "One alternative enhanced interactive interpreter that has been around for "
