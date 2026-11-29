@@ -1,7 +1,8 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) 2001 Python Software Foundation
 # This file is distributed under the same license as the Python package.
-# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# Rezha Julio <contact@rezhajulio.id>, 2026.
+# Herpiko Dwi Aguno <herpiko@gmail.com>, 2026.
 #
 #, fuzzy
 msgid ""
@@ -19,15 +20,17 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 msgid "Pending removal in Python 3.18"
-msgstr ""
+msgstr "Menunggu penghapusan pada Python 3.18"
 
 msgid ""
 "No longer accept a boolean value when a file descriptor is expected. "
 "(Contributed by Serhiy Storchaka in :gh:`82626`.)"
 msgstr ""
+"Tidak lagi menerima nilai boolean ketika sebuah deskriptor berkas "
+"diharapkan. (Dikontribusikan oleh Serhiy Storchaka dalam :gh:`82626`.)"
 
 msgid ":mod:`decimal`:"
-msgstr ""
+msgstr ":mod:`decimal`:"
 
 msgid ""
 "The non-standard and undocumented :class:`~decimal.Decimal` format specifier "
@@ -35,12 +38,17 @@ msgid ""
 "implementation, has been deprecated since Python 3.13. (Contributed by "
 "Serhiy Storchaka in :gh:`89902`.)"
 msgstr ""
+"Penentu format ``'N'`` dari :class:`~decimal.Decimal` yang nonstandar dan "
+"tidak terdokumentasi, yang hanya didukung dalam implementasi C dari "
+"modul :mod:`!decimal`, sudah tidak disarankan lagi sejak Python 3.13. "
+"(Dikontribusikan oleh Serhiy Storchaka dalam :gh:`89902`.)"
 
 msgid "Deprecations defined by :pep:`829`:"
-msgstr ""
+msgstr "Hal-hal usang yang didefinisikan oleh :pep:`829`:"
 
 msgid "``import`` lines in :file:`{name}.pth` files are silently ignored."
 msgstr ""
+"Baris ``import`` dalam berkas :file:`{name}.pth` diabaikan secara diam-diam."
 
 msgid "(Contributed by Barry Warsaw in :gh:`148641`.)"
-msgstr ""
+msgstr "(Dikontribusikan oleh Barry Warsaw dalam :gh:`148641`.)"
